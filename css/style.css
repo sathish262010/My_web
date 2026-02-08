@@ -52,10 +52,12 @@ img {
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 20px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 16px;   /* mobile safety padding */
+  margin: 0 auto;
 }
+
 
 .section-padding {
     padding: 80px 0;
@@ -502,4 +504,25 @@ img {
     .features-grid {
         grid-template-columns: 1fr;
     }
+
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 40px 16px;
+  }
+
+  .features-grid,
+  .cards,
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
 }
