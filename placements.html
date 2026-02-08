@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placements - SkillBridgeCareers</title>
+    <link rel="icon" type="image/png"  href="../images/faviconn.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .stats-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-bottom: 60px;
+        }
+
+        .stat-item {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1.2rem;
+            color: var(--text-color);
+        }
+
+        .testimonials {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            padding: 80px 0;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: #111827;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: rgb(0, 162, 86);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '\201C';
+            font-size: 5rem;
+            color: rgba(37, 99, 235, 0.1);
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            font-family: serif;
+        }
+
+        .testimonial-card p{
+            color: rgba(191, 191, 191, 0.914);
+        }
+
+        .student-info {
+            display: flex;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .student-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #ddd;
+            margin-right: 15px;
+            background-size: cover;
+        }
+
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 30px;
+            align-items: center;
+            justify-items: center;
+            margin-top: 40px;
+        }
+
+        .partner-logo {
+            width: 120px;
+            height: 60px;
+            background-color: #f3f4f6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+            color: #6b7280;
+            font-weight: 600;
+        }
+
+        .company-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.companies{
+    margin-bottom: 40px;
+
+}
+
+.company-card {
+  background: whitesmoke;
+  border-radius: 12px;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.company-card img {
+  max-width: 160px;
+  max-height: 60px;
+  object-fit: contain;
+  object-position:center;
+  filter: grayscale(100%);
+}
+
+.company-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.company-card:hover img {
+  filter: grayscale(0%);
+}
+.stats-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #fff;
+}
+
+.section-title {
+    margin-top: 35px;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  font-weight: 700;
+  
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 20px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.stat-icon {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #38bdf8; /* modern blue */
+}
+
+
+.stat-label {
+  font-size: 1rem;
+  color: #cbd5f5;
+  letter-spacing: 0.5px;
+}
+
+.stat-card.highlight {
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar --> 
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+        <img src="../images/logo.png" class="logo-img"> </div>
+        <div class="text-logo"> 
+           <h1 class="main">
+             SkillBridge
+           <span class="sub">CAREERS</span>
+            </h1>
+        </div>
+        <div> </div>
+          <div> </div>
+         <div></div>
+          <div></div>
+           <div></div>
+            <div></div>
+             <div></div>
+              <div></div>
+               <div></div>
+                <div></div>
+                 <div></div>
+                  <div></div>
+                   <div></div>
+                    <div></div>
+                     <div></div>
+                      <div></div>
+                       <div></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="placements.html">Placements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="stats-section">
+  <div class="container">
+    <h2 class="section-title">Our Success Stories</h2>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-icon">🎓</span>
+        <h3 class="stat-number" data-target="10000">10000+</h3>
+        <p class="stat-label">Students Trained</p>
+      </div>
+
+      <div class="stat-card">
+        <span class="stat-icon">⏱️</span>
+        <h3 class="stat-number" data-target="120">120+</h3>
+        <p class="stat-label">Training Hours</p>
+      </div>
+
+      <div class="stat-card highlight">
+        <span class="stat-icon">💼</span>
+        <h3 class="stat-number" data-target="12">24 LPA</h3>
+        <p class="stat-label">Highest Package</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="companies">
+     <h1 class="section-title">Industry-ready training for top company placements.</h1>
+  <div class="company-grid">
+    <div class="company-card">
+      <img src="../images/zoho.png" alt="zoho logo">
+    </div>
+    
+    <div class="company-card">
+      <img src="../images/wipro.png" alt="Wipro logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/accenture.png" alt="Accenture logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/cap.png" alt="Capgemini logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/hcl.png" alt="HCL logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/cognizant.png" alt="Cognizant logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/techmahindra.png" alt="Tech Mahindra logo">
+    </div>
+
+    
+    <div class="company-card">
+      <img src="../images/oracle.png" alt="Oracle logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/tcs.png" alt="TCS logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/infosys.png" alt="Infosys logo">
+    </div>
+    
+    <div class="company-card">
+      <img src="../images/amazon.png" alt="Amazon logo">
+    </div>
+    <div class="company-card">
+      <img src="../images/ibm.png" alt="IBM logo">
+    </div>
+  </div>
+</section>
+
+    
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title" style="color: #111827;">What Our Students Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Trainers explanation was very clear. It was very useful for placements and will be helpful in the future too. Overall it was a valuable experience.Thanks to the SkillBridgeCareers "</p>
+                    
+                </div>
+                <div class="testimonial-card">
+                    <p>"I was weak in coding, but the technical training here started from basics and went to advanced
+                        levels. I am now a full-stack developer."</p>
+                    
+                </div>
+                <div class="testimonial-card">
+                    <p>"The placement support is genuine. They kept sending me opportunities until I got placed. Best
+                        institute for freshers!"</p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+       <div >
+                <img style="
+                   border-radius: 40px;
+                    margin-top:15px;
+                    margin-left: 45px; 
+                    width:200px; "  src="../images/logo.png">
+            </div>
+            <div class="footer-col">
+                 
+                <h1 class="main">SkillBridge<br><span class="sub">CAREERS</h1>
+                <p>Empowering students to achieve their career goals through quality training and placement support.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+            
+                </div>
+            </div>
+        
+            <div class="footer-col">
+                
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                
+            </div>
+            
+            <div class="footer-col">
+                <h4 style="margin-left: 20px;">Contact Info</h4>
+                <p style="margin-left: 20px;"><i class="fas fa-map-marker-alt"></i>Arni, Tamil Nadu, India.
+</p>
+                <p style="margin-left: 20px;" ><i class="fas fa-phone"></i> +91 95979 49801</p>
+                <p  style="margin-left: 20px;"><i class="fas fa-envelope"></i> contact@skillbridgecareers.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SkillBridgeCareers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+
+</html>

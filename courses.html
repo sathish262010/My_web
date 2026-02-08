@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - SkillBridgeCareers</title>
+    <link rel="icon" type="image/png"  href="../images/faviconn.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+        }
+
+        /* HERO */
+        .courses-hero {
+            background: linear-gradient(135deg, #0f172a, #020617);
+            color: #fff;
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .courses-hero h1 {
+            color:rgb(0, 162, 86);
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .courses-hero p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+            color: #cbd5f5;
+        }
+
+        /* COURSES SECTION */
+        .courses-section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 20px;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+        }
+
+        .course-card {
+            background: #ffffff;
+            padding: 35px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .course-card i {
+            font-size: 38px;
+            color: #22c55e;
+            margin-bottom: 20px;
+        }
+
+        .course-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .course-card p {
+            color: #475569;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .course-card ul {
+            padding-left: 18px;
+            margin-bottom: 25px;
+            color: #334155;
+        }
+
+        .course-card ul li {
+            margin-bottom: 8px;
+        }
+
+        .course-card a {
+            display: inline-block;
+            padding: 12px 26px;
+            background: #0f172a;
+            color: #fff;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .course-card a:hover {
+            background: #22c55e;
+            color: #000;
+        }
+
+        /* CTA */
+        .courses-cta {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            padding: 80px 20px;
+            text-align: center;
+            color: #000;
+        }
+
+        .courses-cta h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .courses-cta p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .courses-cta a {
+            background: #000;
+            color: #fff;
+            padding: 14px 34px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .courses-cta a:hover {
+            background: #020617;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar --> 
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+        <img src="../images/logo.png" class="logo-img"> </div>
+        <div class="text-logo"> 
+           <h1 class="main">
+             SkillBridge
+           <span class="sub">CAREERS</span>
+            </h1>
+        </div>
+        <div> </div>
+          <div> </div>
+         <div></div>
+          <div></div>
+           <div></div>
+            <div></div>
+             <div></div>
+              <div></div>
+               <div></div>
+                <div></div>
+                 <div></div>
+                  <div></div>
+                   <div></div>
+                    <div></div>
+                     <div></div>
+                      <div></div>
+                       <div></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="placements.html">Placements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="courses-hero">
+        <h1>Our Courses</h1>
+        <p>
+            Industry-focused training programs designed to build skills,
+            boost confidence, and enhance employability.
+        </p>
+    </section>
+
+    <!-- COURSES -->
+    <section class="courses-section">
+        <div class="courses-grid">
+
+            
+          <!-- Placement -->
+            <div class="course-card">
+                <i class="fas fa-briefcase"></i>
+                <h3>Placement Preparation</h3>
+                <p>
+                    Complete placement support to help you crack interviews
+                    and secure your dream job.
+                </p>
+                <ul>
+                    <li>Resume Building</li>
+                    <li>Mock Interviews</li>
+                    <li>HR Interview Prep</li>
+                </ul>
+                <a href="contact.html">Enroll Now</a>
+            </div>
+
+            <!-- Technical -->
+            <div class="course-card">
+                <i class="fas fa-code"></i>
+                <h3>Technical Training</h3>
+                <p>
+                    Hands-on technical courses aligned with current
+                    industry requirements.
+                </p>
+                <ul>
+                    <li>C, C++, Java, Python</li>
+                    <li>Data Structures</li>
+                    <li>Web Development</li>
+                </ul>
+                <a href="contact.html">Enroll Now</a>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="course-card">
+                <i class="fas fa-comments"></i>
+                <h3>Soft Skills</h3>
+                <p>
+                    Improve communication, confidence, and professional
+                    behavior for interviews.
+                </p>
+                <ul>
+                    <li>Communication Skills</li>
+                    <li>Group Discussions</li>
+                    <li>Personality Development</li>
+                </ul>
+                <a href="contact.html">Enroll Now</a>
+            </div>
+
+            
+
+            <!-- Quantitative Aptitude -->
+<div class="course-card">
+    <i class="fas fa-calculator"></i>
+    <h3>Quantitative Aptitude</h3>
+    <p>
+        Master numerical problem-solving skills required for
+        campus placements and competitive exams.
+    </p>
+    <ul>
+        <li>Arithmetic & Algebra</li>
+        <li>Time, Speed & Distance</li>
+        <li>Percentages & Ratios</li>
+    </ul>
+    <a href="contact.html">Enroll Now</a>
+</div>
+
+<!-- Logical Reasoning -->
+<div class="course-card">
+    <i class="fas fa-puzzle-piece"></i>
+    <h3>Logical Reasoning</h3>
+    <p>
+        Develop analytical and logical thinking to solve
+        complex reasoning problems confidently.
+    </p>
+    <ul>
+        <li>Blood Relations</li>
+        <li>Seating Arrangements</li>
+        <li>Data Sufficiency</li>
+    </ul>
+    <a href="contact.html">Enroll Now</a>
+</div>
+
+<!-- Government Exams -->
+<div class="course-card">
+    <i class="fas fa-landmark"></i>
+    <h3>Government Exams</h3>
+    <p>
+        Comprehensive preparation for major government
+        competitive exams with expert guidance.
+    </p>
+    <ul>
+        <li>Banking (IBPS, SBI)</li>
+        <li>SSC & Railway Exams</li>
+        <li>TNPSC & Other State Exams</li>
+    </ul>
+    <a href="contact.html">Enroll Now</a>
+</div>
+
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="courses-cta">
+        <h2>Start Your Career Journey Today</h2>
+        <p>Choose the right course and get trained by industry experts.</p>
+        <a href="contact.html">Contact Us</a>
+    </section>
+
+    
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

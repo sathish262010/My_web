@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SkillBridgeCareers</title>
+    <link rel="icon" type="image/png"  href="../images/faviconn.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-form-wrapper {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+.contact-info-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Header */
+.contact-header h3 {
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.contact-header p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Items */
+.contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Icon circle */
+.icon-box {
+  width: 48px;
+  height: 48px;
+  background: rgba(0, 162, 86, 0.12);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box i {
+  color: rgb(0, 162, 86);
+  font-size: 18px;
+}
+
+/* Text */
+.contact-item h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.contact-item p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Map */
+.map-container {
+  height: 260px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.contact-logo{
+    margin-top:16px;
+    margin-left: 45px;
+    border-radius:300px;
+    width:200px;
+    height:0px;
+    object-fit: cover;
+    object-position: center;
+    vertical-align: center;
+    
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .contact-info-card {
+    padding: 25px;
+  }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar --> 
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+        <img src="../images/logo.png" class="logo-img"> </div>
+        <div class="text-logo"> 
+           <h1 class="main">
+             SkillBridge
+           <span class="sub">CAREERS</span>
+            </h1>
+        </div>
+        <div> </div>
+          <div> </div>
+         <div></div>
+          <div></div>
+           <div></div>
+            <div></div>
+             <div></div>
+              <div></div>
+               <div></div>
+                <div></div>
+                 <div></div>
+                  <div></div>
+                   <div></div>
+                    <div></div>
+                     <div></div>
+                      <div></div>
+                       <div></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="placements.html">Placements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h1 class="section-title">Get in Touch</h1>
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Enter Your Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <label for="course">Interested Course</label>
+                            <select id="course">
+                                <option value="">Select a Course</option>
+                                <option value="Aptitude">Aptitude & Reasoning</option>
+                                <option value="Technical">Technical Training</option>
+                                <option value="Placement">Campus Placement</option>
+                                <option value="Govt">Govt Exam Prep</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Type Your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info Card -->
+<div class="contact-info-card">
+
+  <div class="contact-header">
+    <h3>Contact Information</h3>
+    <p>Feel free to reach out to us anytime</p>
+  </div>
+
+  <div class="contact-items">
+
+    <div class="contact-item">
+      <div class="icon-box">
+        <i class="fas fa-map-marker-alt"></i>
+      </div>
+      <div class="text">
+        <h4>Address</h4>
+        <p>Arni, Tamil Nadu, India</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="icon-box">
+        <i class="fas fa-envelope"></i>
+      </div>
+      <div class="text">
+        <h4>Email</h4>
+        <p>contact@skillbridgecareers.com</p>
+      </div>
+    </div>
+
+    <div class="contact-item">
+      <div class="icon-box">
+        <i class="fas fa-phone"></i>
+      </div>
+      <div class="text">
+        <h4>Phone</h4>
+        <p>+91 95979 49801</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Map -->
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d185.3247537265037!2d79.29651841241854!3d12.66306608384283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1770487189237!5m2!1sen!2sin"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>
+                <img  style="
+                    border-radius: 40px;
+                    margin-top:15px;
+                    margin-left: 45px; 
+                    width:200px;" src="../images/logo.png">
+            </div>
+            <div class="footer-col">
+                <h1 class="main">SkillBridge<br><span class="sub">CAREERS</h1>
+                <p>Empowering students to achieve their career goals through quality training and placement support.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div> </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="placements.html">Placements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+        </div>
+       
+        <div class="footer-bottom">
+            <p>&copy; 2026 SkillBridgeCareers. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script>
+        // Form Validation Script
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+
+            if (name && email && message) {
+                alert('Thank you for contacting us! We will get back to you shortly.');
+                this.reset();
+            } else {
+                alert('Please fill in all required fields.');
+            }
+        });
+    </script>
+</body>
+
+</html>
